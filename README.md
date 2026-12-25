@@ -161,6 +161,8 @@ O projeto agora conta com uma infraestrutura completa para produção:
 
 ### Como Rodar (Full Stack)
 ```bash
+# Na primeira vez, crie o .env com uma senha aleatória para o Neo4j
+[ -f .env ] || echo "NEO4J_PASSWORD=$(openssl rand -hex 24)" > .env
 docker-compose up --build
 ```
 Acesse:
